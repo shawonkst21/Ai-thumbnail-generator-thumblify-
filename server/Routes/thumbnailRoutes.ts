@@ -1,0 +1,11 @@
+import  express from "express";
+import { generateThumbnail } from "../controllers/ThumbnailController";
+
+const ThumbnailRouter=express.Router();
+ThumbnailRouter.post('/generate',generateThumbnail)
+
+export default ThumbnailRouter
+
+
+
+
